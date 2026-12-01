@@ -22,7 +22,7 @@ summary = "Fund the maintenance of the tools your production depends on, togethe
   [tier_labels.professional]
     name = "Professional"
     lede = "When a production system depends on the tool."
-    what = "Your patches are triaged under an SLA and land in the next release."
+    what = "Your patches are triaged first, against a target, and land in the next release."
   [tier_labels.sponsor]
     name = "Sponsor"
     lede = "When your roadmap depends on its roadmap."

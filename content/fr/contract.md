@@ -14,9 +14,9 @@ summary = "Vous parlez à la personne qui fait le travail. Pas de chargé de com
   type       = "Expertise PostgreSQL et maintenance open source amont"
   areaServed = "Europe"
 
-# Les deux choses pour lesquelles on peut réellement s'engager. Volontairement
-# limité à deux : chacune renvoie vers sa propre page, avec son propre prix et
-# son propre engagement.
+# Les choses pour lesquelles on peut réellement s'engager. Liste volontairement
+# courte : chacune renvoie vers sa propre page, avec son propre prix et son
+# propre engagement.
 [[tiers]]
   id      = "onsite"
   name    = "Immersion"
@@ -41,6 +41,18 @@ summary = "Vous parlez à la personne qui fait le travail. Pas de chargé de com
   href = "/fr/membres/"
   cta  = "Voir les paliers"
 
+[[tiers]]
+  id      = "partners"
+  name    = "Programme partenaires"
+  tag     = "annuel, pour les entreprises"
+  bullets = [
+    "Pour les entreprises dont les clients utilisent ces outils",
+    "Sociétés de conseil, éditeurs PostgreSQL, fournisseurs cloud",
+    "Paliers annuels, facturés par YeSQL",
+  ]
+  href = "https://oss.theartofpostgresql.com/partner/"
+  cta  = "Voir le programme (en anglais)"
+
 [contact]
   label   = "Pour tout le reste"
   note    = "Une question structurante, un second avis, quelque chose qui ne rentre dans aucune des deux cases ci-dessus — écrivez directement, sans formulaire entre nous."
@@ -58,10 +70,10 @@ Rester indépendant de cette façon a besoin de la même chose que n'importe
 quelle petite structure ciblée : être financée par des gens qui ont un
 besoin de production réel, pas par un plan marketing ou une feuille de
 route décidée ailleurs. C'est ce qui garde le travail tourné vers ce qui
-compte pour ceux qui le paient, et c'est pourquoi les deux offres présentées
+compte pour ceux qui le paient, et c'est pourquoi les offres présentées
 ici sont tarifées et publiques plutôt que vendues via un processus
-commercial — une journée sur site, et le financement de la maintenance des
-outils open source sur lesquels ce travail s'appuie.
+commercial — une journée sur site, et le financement, comme membre ou partenaire,
+de la maintenance des outils open source sur lesquels ce travail s'appuie.
 
 Pour l'exploitation de production complète — une astreinte, un SLA, une
 équipe disponible — c'est un travail d'une autre nature, et

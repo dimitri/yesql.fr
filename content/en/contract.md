@@ -14,8 +14,8 @@ summary = "You talk to the person who does the work. No account manager translat
   type       = "PostgreSQL expertise and upstream open source maintenance"
   areaServed = "Europe"
 
-# The two things you can actually engage for. Kept to two on purpose: each
-# maps to its own page with its own price and its own commitment.
+# The things you can actually engage for. Kept short on purpose: each maps to
+# its own page with its own price and its own commitment.
 [[tiers]]
   id      = "onsite"
   name    = "Onsite"
@@ -40,6 +40,18 @@ summary = "You talk to the person who does the work. No account manager translat
   href = "/en/members/"
   cta  = "See the tiers"
 
+[[tiers]]
+  id      = "partners"
+  name    = "Partner program"
+  tag     = "annual, for companies"
+  bullets = [
+    "For companies whose customers run these tools",
+    "Consultancies, PostgreSQL vendors, cloud providers",
+    "Annual tiers, invoiced by YeSQL",
+  ]
+  href = "https://oss.theartofpostgresql.com/partner/"
+  cta  = "See the partner program"
+
 [contact]
   label   = "Anything else"
   note    = "A structural question, a second opinion, something that does not fit either page above — write directly, no form in between."
@@ -56,9 +68,9 @@ Staying independent this way needs the same thing any small, focused
 practice needs: to be funded by people who have an actual production need,
 not by a marketing plan or a roadmap set somewhere else. That is what keeps
 the work pointed at what matters to the people paying for it, and it is why
-the two things on offer here are priced and public rather than sold through
-a sales process — an onsite day, and funding for the maintenance of the
-open source tools this work is built on.
+the offers here are priced and public rather than sold through
+a sales process — an onsite day, and funding, as a member or a partner,
+for the maintenance of the open source tools this work is built on.
 
 For full production operations — a rota, an SLA, a team on call — that is a
 different shape of work, and [Data Bene](https://data-bene.io/), the former
