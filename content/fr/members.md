@@ -22,7 +22,7 @@ summary = "Financer ensemble la maintenance des outils dont vos productions dép
   [tier_labels.professional]
     name = "Professionnel"
     lede = "Quand une production dépend de l'outil."
-    what = "Vos correctifs sont triés sous engagement et embarqués dans la version suivante."
+    what = "Vos correctifs sont triés en premier, avec un délai cible, et embarqués dans la version suivante."
   [tier_labels.sponsor]
     name = "Sponsor"
     lede = "Quand votre feuille de route dépend de la sienne."

@@ -255,10 +255,6 @@
 @media (min-width: 44rem) { .tier-grid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 68rem) { .tier-grid-4 { grid-template-columns: repeat(4, 1fr); } }
 
-/* Two cards, not three or four: overrides .tier-grid's default 3-column
-   track so two items don't sit lopsided in a row built for more. */
-@media (min-width: 40rem) { .tier-grid-2 { grid-template-columns: repeat(2, 1fr); } }
-
 .tier-link { margin: 1rem 0 0; }
 .tier-link a {
   font-family: var(--font-mono);
