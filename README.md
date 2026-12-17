@@ -91,14 +91,16 @@ site ends up quoting three different prices for the same thing.
 <https://oss.theartofpostgresql.com/>, checked out through ThriveCart at
 <https://sales.theartofpostgresql.com/oss-sponsors/>. `data/members.toml`
 mirrors those tiers (€0 / €100 / €800 / €2k a month, plus €10k per release and
-€3k fast-lane) so this site can describe them without a second price list
+€3k priority fix; its data id stays `fast-lane`) so this site can describe them without a second price list
 drifting away from the real one. **When a price changes over there, change it
 in that one file.** The tier ids are the join between the data file and the
 translated labels in `content/{fr,en}/members.md`.
 
 What membership adds on this side is the **quarterly letter** — what moved in
-The Art of PostgreSQL and in the maintained projects. That is the only thing on
-the page that goes through a Kit form; the paid tiers go to ThriveCart.
+The Art of PostgreSQL and in the maintained projects. It is public, with an
+archive at <https://oss.theartofpostgresql.com/letters/>, so it is not a
+members-only benefit. Its signup is the only thing on the page that goes
+through a Kit form; the paid tiers go to ThriveCart.
 
 ## Where the copy lives
 

@@ -34,7 +34,7 @@ summary = "You talk to the person who does the work. No account manager translat
   tag     = "recurring, funds the tools"
   bullets = [
     "pgloader, pgcopydb, pg_auto_failover, pgextwlist",
-    "Prioritized fixes, releases shipped, a say in the roadmap",
+    "Issues assessed ahead of the public queue, releases shipped, a say in the roadmap",
     "Public tiers, starting free",
   ]
   href = "/en/members/"
@@ -45,7 +45,7 @@ summary = "You talk to the person who does the work. No account manager translat
   name    = "Partner program"
   tag     = "annual, for companies"
   bullets = [
-    "For companies whose customers run these tools",
+    "Membership is for companies that run these tools. Partnership is for companies that ship, host or support them for others",
     "Consultancies, PostgreSQL vendors, cloud providers",
     "Annual tiers, invoiced by YeSQL",
   ]
