@@ -5,8 +5,8 @@ slug    = "members"
 weight  = 30
 nav     = "Members"
 description = "Upstream maintenance for pgloader, pgcopydb, pg_auto_failover and pgextwlist: prioritized fixes, roadmap influence, and a public quarterly letter."
-kicker  = "Open source maintenance, co-funded"
-summary = "Fund the maintenance of the tools your production depends on, together. Prioritized fixes, releases shipped, roadmap influence — and a public quarterly letter."
+kicker  = "Open source maintenance, co-funded, from the author"
+summary = "Fund the maintenance of the tools your production depends on, together: an investment in the stability of your own infrastructure. A first look at your issues within a week, a say in the roadmap, access to the author by GitHub or email, and a public quarterly letter."
 
 # Headings of the two card groups, and the note under them.
 [groups]

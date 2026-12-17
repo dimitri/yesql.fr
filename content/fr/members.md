@@ -5,8 +5,8 @@ slug    = "membres"
 weight  = 30
 nav     = "Membres"
 description = "Maintenance amont de pgloader, pgcopydb, pg_auto_failover et pgextwlist : correctifs priorisés, influence sur la feuille de route, et une lettre trimestrielle publique."
-kicker  = "Maintenance open source, co-financée"
-summary = "Financer ensemble la maintenance des outils dont vos productions dépendent. Correctifs priorisés, versions publiées, influence sur la feuille de route — et une lettre trimestrielle publique."
+kicker  = "Maintenance open source, co-financée, par l'auteur"
+summary = "Financer ensemble la maintenance des outils dont vos productions dépendent : un investissement dans la stabilité de votre propre infrastructure. Un premier regard sur vos tickets sous une semaine, un mot à dire sur la feuille de route, un accès à l'auteur par GitHub ou e-mail, et une lettre trimestrielle publique."
 
 # Intertitres des deux groupes de cartes, et la note qui les suit.
 [groups]
