@@ -39,8 +39,8 @@ available = "Si tout ça vous est directement utile : je prends un petit nombre 
 # lecteur vient de voir une section dédiée à la campagne juste avant.
 [members_teaser]
   tag   = "une autre façon de soutenir ce travail"
-  title = "Support récurrent, finançant la maintenance toute l'année"
-  lede  = "Au-delà de financer une fonctionnalité précise : les membres financent la maintenance au quotidien de ces outils — correctifs prioritaires, influence sur la feuille de route, une lettre trimestrielle sur ce qui a bougé. Les paliers commencent gratuitement."
+  title = "Adhésion récurrente, finançant la maintenance toute l'année"
+  lede  = "Au-delà de financer une fonctionnalité précise : les membres financent la continuité de la maintenance de ces outils — un premier examen de vos tickets avant la file publique, une influence sur la feuille de route, une lettre trimestrielle sur ce qui a bougé. Les paliers commencent gratuitement."
   cta   = "Voir les paliers"
   href  = "/fr/membres/"
 +++

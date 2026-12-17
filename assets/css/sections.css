@@ -293,6 +293,11 @@
 .tier-lede { color: var(--text); font-size: 0.93rem; margin-bottom: 0.4rem; }
 .tier-what { color: var(--text-muted); font-size: 0.88rem; margin: 0; }
 
+.tier-group { font-size: 1.2rem; margin: 2.5rem 0 0; }
+.tiers-note { margin: 1.5rem 0 0; max-width: 66ch; color: var(--text-muted); font-size: 0.92rem; }
+.letter-archive { margin: 0.6rem 0 0; font-size: 0.9rem; }
+.letter-archive a { color: var(--accent); }
+
 .oneoff-grid {
   list-style: none; padding: 0; margin: 1rem 0 0;
   display: grid; gap: 1rem;

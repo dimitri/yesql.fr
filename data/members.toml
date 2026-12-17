@@ -38,6 +38,8 @@ projects = ["pgloader", "pgcopydb", "pg_auto_failover", "pgextwlist"]
   period   = "month"
 
 # One-off purchases, for a specific release or a specific blocker.
+# The "fast-lane" id is only a join key: the label shown is "Priority fix"
+# (content/<lang>/members.md). Renaming the id would break that join.
 [[oneoff]]
   id     = "per-release"
   price  = 10000

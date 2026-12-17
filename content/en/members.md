@@ -4,29 +4,35 @@ type    = "members"
 slug    = "members"
 weight  = 30
 nav     = "Members"
-description = "Upstream maintenance for pgloader, pgcopydb, pg_auto_failover and pgextwlist: prioritized fixes, roadmap influence, and a quarterly letter for members only."
-kicker  = "Open source maintenance, co-funded"
-summary = "Fund the maintenance of the tools your production depends on, together. Prioritized fixes, releases shipped, roadmap influence — and a quarterly letter for members only."
+description = "Upstream maintenance for pgloader, pgcopydb, pg_auto_failover and pgextwlist: prioritized fixes, roadmap influence, and a public quarterly letter."
+kicker  = "Open source maintenance, co-funded, from the author"
+summary = "Fund the maintenance of the tools your production depends on, together: an investment in the stability of your own infrastructure. A first look at your issues within a week, a say in the roadmap, access to the author by GitHub or email, and a public quarterly letter."
+
+# Headings of the two card groups, and the note under them.
+[groups]
+  membership = "Maintenance membership"
+  fund       = "Fund a specific piece of work"
+  note       = "Open source, best effort, at full focus: your membership pays the bills, so my working days go to these tools instead of to other work to stay afloat. The code stays free to use at €0. What you buy is an earlier look at your issues, a say in the roadmap, and tools that keep being maintained. Releases target a quarterly cadence; funding is what makes each cycle happen."
 
 # Labels for the recurring tiers, keyed by the `id` in data/members.toml.
 # No amount here: the prices live in the data file, exactly once.
 [tier_labels]
   [tier_labels.community]
     name = "Community"
-    lede = "For evaluating, or for non-critical use."
-    what = "Best-effort, through GitHub, like everyone else."
+    lede = "For evaluating, or non-critical use."
+    what = "Open source, best effort, through GitHub, like everyone else."
   [tier_labels.supporter]
     name = "Supporter"
-    lede = "Your issues stop getting lost in the queue."
-    what = "Priority queue, answered within a few days."
+    lede = "You keep these tools maintained, and you are counted."
+    what = "Named in the quarterly letter (with your permission), and a non-binding vote on roadmap priorities. No triage target."
   [tier_labels.professional]
     name = "Professional"
     lede = "When a production system depends on the tool."
-    what = "Your patches are triaged first, against a target, and land in the next release."
+    what = "A written first assessment within 5 business days (target), ahead of the public queue. Reproducible fixes are scheduled for the next release."
   [tier_labels.sponsor]
     name = "Sponsor"
     lede = "When your roadmap depends on its roadmap."
-    what = "Roadmap input, and development bandwidth reserved for you."
+    what = "Everything in Professional, plus roadmap input and development time reserved for you each quarter."
 
 # One-off purchases.
 [oneoff_labels]
@@ -36,14 +42,16 @@ summary = "Fund the maintenance of the tools your production depends on, togethe
     what = "Your fixes and features prioritized in one given release, and your name in the release notes."
     note = "One sponsor per release."
   [oneoff_labels."fast-lane"]
-    name = "Fast lane"
+    name = "Priority fix"
     unit = "per issue"
-    what = "One specific blocker, handled and shipped in the next release."
+    lede = "One urgent blocker, put first."
+    what = "Scheduled for the next release, with a written first assessment within 5 business days (target). No subscription required."
 
 # Membership's own benefit — the one the store does not sell.
 [newsletter]
   title = "The quarterly letter"
-  tag   = "members only"
+  archive_label = "Read past letters"
+  archive_href  = "https://oss.theartofpostgresql.com/letters/"
   lede  = "Four times a year, what moved — in The Art of PostgreSQL and in the projects I maintain. Not a blog digest, not a promotion."
   bullets = [
     "What is new in The Art of PostgreSQL: chapters, workshops, material",

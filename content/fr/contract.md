@@ -35,7 +35,7 @@ summary = "Vous parlez à la personne qui fait le travail. Pas de chargé de com
   tag     = "récurrent, finance les outils"
   bullets = [
     "pgloader, pgcopydb, pg_auto_failover, pgextwlist",
-    "Correctifs priorisés, versions publiées, un mot à dire sur la feuille de route",
+    "Tickets examinés avant la file publique, versions publiées, un mot à dire sur la feuille de route",
     "Paliers publics, à partir de gratuit",
   ]
   href = "/fr/membres/"
@@ -46,7 +46,7 @@ summary = "Vous parlez à la personne qui fait le travail. Pas de chargé de com
   name    = "Programme partenaires"
   tag     = "annuel, pour les entreprises"
   bullets = [
-    "Pour les entreprises dont les clients utilisent ces outils",
+    "L'adhésion est pour les entreprises qui utilisent ces outils. Le partenariat est pour celles qui les livrent, les hébergent ou les prennent en charge pour d'autres",
     "Sociétés de conseil, éditeurs PostgreSQL, fournisseurs cloud",
     "Paliers annuels, facturés par YeSQL",
   ]
@@ -64,7 +64,7 @@ Cette activité fonctionne comme une pratique solo, volontairement. Parler à
 la personne qui va réellement faire le travail — et non à un chargé de
 compte qui le relaie à quelqu'un d'autre — fait qu'il se perd moins de
 choses entre le problème et la correction, et que l'incitation est de le
-résoudre, pas d'occuper un palier de support.
+résoudre, pas d'occuper un palier de service.
 
 Rester indépendant de cette façon a besoin de la même chose que n'importe
 quelle petite structure ciblée : être financée par des gens qui ont un
