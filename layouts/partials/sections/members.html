@@ -45,6 +45,11 @@
             <span class="tier-period">/ {{ i18n (printf "per_%s" .period) }}</span>
           {{- end -}}
         </p>
+        {{- if eq .price 0 }}
+        <p class="tier-annual">{{ i18n "tier_free_note" }}</p>
+        {{- else if eq .period "month" }}
+        <p class="tier-annual">{{ i18n "tier_annual" (dict "amount" (lang.FormatCurrency 0 $c.currency (mul .price 12))) }}</p>
+        {{- end }}
         <p class="tier-lede">{{ $l.lede }}</p>
         <p class="tier-what">{{ $l.what }}</p>
         {{- if gt .price 0 }}
@@ -79,6 +84,7 @@
     {{- with $groups.note }}
     <p class="tiers-note">{{ . }}</p>
     {{- end }}
+    <p class="tiers-note"><a href="https://oss.theartofpostgresql.com/partner/" rel="noopener">{{ i18n "partner_note" }} →</a></p>
 
     {{- /* ---- The other door ----------------------------------------
            Every price above links to a card checkout. A company large

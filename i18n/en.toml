@@ -57,6 +57,11 @@ elsewhere_docs = "Docs"
 
 # A TOML table swallows every key declared after it, so the one plural form on
 # this site lives at the very end of the file. Add new flat keys ABOVE it.
+# Members page: price notes
+tier_free_note = "free for everyone"
+tier_annual    = "or {{ .amount }} a year, invoiced annually"
+partner_note   = "Do you ship, host or support these tools for your own customers? See the partner program"
+
 [fund_backers]
   one   = "{{ .Count }} backer"
   other = "{{ .Count }} backers"

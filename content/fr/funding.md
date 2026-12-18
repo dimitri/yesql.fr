@@ -40,10 +40,10 @@ fonctionné précisément parce que le projet avait un seul bénévole épuisé 
 personne pour veiller sur lui.
 
 Personne n'avait prévu que ce mainteneur devienne un point de défaillance
-unique pour une part significative du trafic SSH d'Internet. C'est arrivé
-parce que c'est exactement à quoi ressemble, par défaut, un projet à
-mainteneur unique et non financé — et la plupart d'entre eux ressemblent
-exactement à ça.
+unique pour une part significative du trafic SSH d'Internet. Ce qui aurait
+aidé est peu glamour : du temps payé pour maintenir le projet, et des gens qui
+veillent les uns sur les autres. Le reste de cette page porte sur les façons de
+financer cela.
 
 ## Ce que « contribuer » veut vraiment dire
 

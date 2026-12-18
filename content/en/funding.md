@@ -35,9 +35,9 @@ sophisticated supply-chain attacks ever documented, and it worked precisely
 because the project had one exhausted volunteer and no one watching his back.
 
 Nobody planned for that maintainer to be a single point of failure for a
-meaningful share of the internet's SSH traffic. It happened because that is
-simply what an unfunded single-maintainer project looks like by default, and
-most of them look exactly like that.
+meaningful share of the internet's SSH traffic. What would have helped is
+unglamorous: paid time to maintain the project, and people watching each
+other's back. The rest of this page is about the ways that gets funded.
 
 ## What "contribute" actually means
 
