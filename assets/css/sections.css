@@ -290,6 +290,7 @@
 .tier-price { margin: 0 0 0.6rem; display: flex; align-items: baseline; gap: 0.3rem; flex-wrap: wrap; }
 .tier-amount { color: var(--accent); font-size: 1.5rem; font-weight: 600; }
 .tier-period { color: var(--text-faint); font-size: 0.8rem; }
+.tier-annual { color: var(--text-faint); font-size: 0.78rem; margin: 0 0 0.5rem; }
 .tier-lede { color: var(--text); font-size: 0.93rem; margin-bottom: 0.4rem; }
 .tier-what { color: var(--text-muted); font-size: 0.88rem; margin: 0; }
 

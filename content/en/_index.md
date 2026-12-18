@@ -39,7 +39,7 @@ available = "If any of this is directly useful to your team: I take on a small n
 [members_teaser]
   tag   = "another way to back this work"
   title = "Recurring membership, funding maintenance year-round"
-  lede  = "Beyond backing a specific feature: members fund the continuity of these tools' maintenance — issues assessed ahead of the public queue, roadmap input, a quarterly letter on what moved. Tiers start free."
+  lede  = "Beyond backing a specific feature: members fund the continuity of these tools' maintenance — a written first assessment of your issues within 5 business days (a target), roadmap input, a quarterly report on what moved. Tiers start free."
   cta   = "See the tiers"
   href  = "/en/members/"
 +++
